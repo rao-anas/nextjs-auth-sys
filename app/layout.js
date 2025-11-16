@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Home",
-  description: "Authentication Application",
+  title: "Authentication App - Rao Anas",
+  description: "Modern authentication application with Google and GitHub OAuth - Assignment by Rao Anas",
 };
 
 export default function RootLayout({ children }) {
